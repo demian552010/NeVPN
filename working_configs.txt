@@ -1,5 +1,0 @@
-vless://0058c215-ab1e-400c-a403-b5b2fda7e846@104.16.0.0:8080?encryption=none&amp;type=ws&amp;path=%2F&amp;host=tr-cd.sublink-vip2.com#@Capoit
-vless://0058c215-ab1e-400c-a403-b5b2fda7e846@104.16.0.0:8080?path=%2F&amp;security=none&amp;encryption=none&amp;host=tr-cd.sublink-vip2.com&amp;type=ws#%F0%9F%87%A8%F0%9F%87%A6%40FreakConfig
-vless://0bbcbcbf-a964-4e47-b8c5-c4917708ef93@45.130.125.162:8443?mode=auto&amp;path=%2F%3Fed&amp;security=tls&amp;alpn=h3%2Ch2&amp;encryption=none&amp;insecure=0&amp;fp=chrome&amp;type=xhttp&amp;allowInsecure=0&amp;sni=sh.mojaz-persian-music.ir#%40prrofile_purple%20%20%E2%99%A5%EF%B8%8F%F0%9F%91%88%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85
-vless://0058c215-ab1e-400c-a403-b5b2fda7e846@104.16.0.0:8080?security=none&amp;allowInsecure=0&amp;encryption=none&amp;type=ws&amp;host=tr-cd.sublink-vip2.com&amp;path=/#@V2range
-vless://2e8c7f71-e3da-45e6-bdab-dda715beb364@104.21.47.0:2095?security=none&amp;type=httpupgrade&amp;headerType=&amp;path=%2F&amp;host=gb.carefreemob2.com.#V2rayng_Fast
